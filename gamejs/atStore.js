@@ -12,7 +12,7 @@ function AtStore() {
         op3 = "Art Supply";
 
         storeDropdown = createSelect();
-        storeDropdown.size(200,150);
+        storeDropdown.size(200,90);
         storeDropdown.position(width/2-80, height/3-20);
         storeDropdown.option(op1);
         storeDropdown.option(op2);
