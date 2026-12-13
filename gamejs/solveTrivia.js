@@ -91,7 +91,7 @@ function Trivia() {
           gui.option('right', width/2-100, 290, 210, 22)
           .hide()
         .group('q')
-        .text("1,214")
+        .text("1,545")
         .setAction(() => {
             answer = "right";
         });
@@ -172,7 +172,7 @@ function Trivia() {
         textAlign(LEFT);
         textSize(20);
         textFont("Times New Roman");
-        text("How big is Rhode Island (in square miles)?", width/2, height/5, 400);
+        text("In square miles, how big is Rhode Island (land + water)?", width/2, height/5, 400);
         image(cashier, width/2+150,height/2-75,445,545);
 
         gui.draw();
