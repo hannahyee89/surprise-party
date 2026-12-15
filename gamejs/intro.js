@@ -65,7 +65,7 @@ function Intro()
         fill(0);
         textAlign(LEFT);
         textSize(22);
-        text("It’s your friend’s birthday! Throw a surprise party for them and see if they like it. Maybe they won’t, who knows.\n\n[!] This has audio, but maybe turn down your volume somewhat.",
+        text("It’s your friend’s birthday! Throw a surprise party for them and see if they like it. Maybe they won’t, who knows.\n\n[!] If you are on Windows, set DPI Scaling to 100%",
             bkImage.width/6+40, bkImage.height/3+50, 240);
 
         gui.draw();
